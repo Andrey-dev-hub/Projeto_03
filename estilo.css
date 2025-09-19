@@ -1,0 +1,326 @@
+body{
+    background-image: url(imagens/background.jpg);
+}
+
+h1{
+    text-align: center;
+    font-size: xx-large;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    box-shadow: 3px 8px 10px 2px rgb(255, 255, 255);
+    margin-left: 250px ;
+    margin-right: 250px;
+    position: relative;
+    top: -10px;
+}
+
+#menu{
+    position: absolute;
+    top: 640px;
+    margin-left: 428px;
+    padding: 2px;
+    border: 1px solid black;
+    box-shadow: 2px 4px 10px 2px white;
+    
+
+}
+
+#conteudo{
+position: absolute;
+margin-left: 112px;
+top: 700px;
+border: 2px solid black;
+box-shadow: 2px 4px 10px 2px white;
+width: 900px;
+height: auto;
+background-color: rgb(0, 0, 0) ;
+}
+
+#conteudo-lateral-2{
+position: absolute;
+margin-left: 950px;
+top: -3px;
+border: 2px solid black;
+box-shadow: 2px 4px 10px 2px white;
+width: 200px;
+height: auto;
+background-color: rgb(0, 0, 0) ;
+}
+
+#conteudo-lateral{
+position: absolute;
+margin-left: 1080px;
+top: 700px;
+border: 2px solid black;
+box-shadow: 2px 4px 10px 2px white;
+width: 200px;
+height: auto;
+background-color: rgb(0, 0, 0) ;
+}
+
+.link{
+    color: white;
+    text-decoration: none;
+    font-family: monospace;
+    font-size: x-large;
+}
+
+.link:hover{
+    color: black;
+    background-color: rgb(162, 23, 255);
+}
+
+
+.google{
+    color: white;
+    text-decoration: none;
+    box-shadow: 1px 4px 6px 1px purple;
+}
+
+.google:hover{
+    color: black;
+    background-color: rgb(162, 23, 255);
+}
+
+.veja-mais{
+     color: white;
+    text-decoration: underline blue;
+    box-shadow: 1px 4px 6px 1px purple;
+}
+
+.veja-mais:hover{
+     color: black;
+    background-color: rgb(162, 23, 255);
+}
+
+.link-topico{
+    color: black;
+    clear: left;
+    font-size: medium;
+    text-decoration: none;
+}
+
+.link-topico:hover{
+    text-decoration: underline;
+}
+
+.banner{
+    position: absolute;
+    top: 58px;
+    width: 1100px;
+    margin: 10px ;
+    margin-left: 110px;
+   box-shadow: 0px 2px 3px 0px white;
+
+}
+
+.copilot-logo{
+    position: absolute;
+    width: 70px;
+    margin-left: 630px;
+    top: 350px ;
+}
+
+.gemini-logo{
+    position: absolute;
+    width: 140px;
+    margin-left: 870px;
+    top: 310px;
+    background: white;
+
+}
+
+.twitter{
+    position: absolute;
+    width: 50px;
+    margin-left: 530px;
+    top: 550px;
+}
+
+.insta-logo{
+    position: absolute;
+    width: 80px;
+    margin-left: 600px ;
+    top: 555px ;
+}
+
+.facebook-logo{
+    position: absolute;
+    width: 70px;
+    margin-left: 680px ;
+    top: 541px ;
+}
+
+.linkedin-logo{
+    position: absolute;
+    width: 60px ;
+    margin-left: 760px ;
+    top:545px ;
+}
+
+.paragrafo-1{
+    clear: left;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.paragrafo-2{
+    clear: left;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.paragrafo-3{
+    clear: right;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+
+.paragrafo-4{
+    clear: center;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.paragrafo-2-google{
+    
+    clear: right;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.paragrafo-lateral{
+    color: white;
+}
+
+.data{
+    color: gray;
+}
+
+.titulo{
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+    font-size: larger;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.titulo-2{
+     color: white;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: underline;
+    text-align: left;
+}
+
+.titulo-lateral{
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+     box-shadow: 1px 4px 6px 1px purple;
+     border: 2px solid black;
+     text-align: center;
+     font-size: large;
+}
+
+.lista-ordenada-1{
+    color: white;
+}
+
+.topico-1{
+    color: rgb(0, 0, 0);
+    position: relative;
+    margin-left: 60px;
+    box-shadow: 1px 4px 8px 1px purple;
+    background-color: white;
+}
+
+.topico-2{
+     color: rgb(0, 0, 0);
+    position: absolute;
+    top: 1479px;
+    margin-left: 360px;
+    box-shadow: 1px 4px 8px 1px purple;
+    background-color: white;
+}
+
+.topico-3{
+      color: rgb(0, 0, 0);
+    position: absolute;
+    top: 1480px;
+    margin-left: 610px;
+    box-shadow: 1px 4px 8px 1px purple;
+    background-color: white;
+}
+
+.topico-1-gemini{
+    color: rgb(0, 0, 0);
+    position: relative;
+    margin-left: 100px;
+    box-shadow: 1px 4px 8px 1px purple;
+    background-color: white;
+}
+
+.topico-2-gemini{
+   color: rgb(0, 0, 0);
+    position: absolute;
+    top: 468px;
+    margin-left: 550px;
+    box-shadow: 1px 4px 8px 1px purple;
+    background-color: white;
+}
+
+.topico-2-copilot{
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 602px;
+    margin-left: 550px;
+    box-shadow: 1px 4px 8px 1px purple;
+    background-color: white;
+}
+
+
+
+.imagem-ia{
+    width: 480px;
+    float: right;
+   border: 2px solid black;
+   box-shadow: 1px 2px 4px 1px rgb(198, 6, 170);
+}
+
+.imagem-google{
+    width: 490px;
+    float: left;
+   border: 1px solid black;
+   box-shadow: 1px 2px 4px 1px rgb(198, 6, 170);
+}
+
+.imagem-tipo{
+    width: 480px;
+    float:left;
+    position: relative;
+    margin-right: 30px;
+   border: 2px solid black;
+   box-shadow: 1px 2px 4px 1px rgb(198, 6, 170);
+}
+
+.img-falso{
+    float: right;
+}
+
+.gpt-1{
+    width: 250px;
+    height: auto;
+}
+
+.gpt-2{
+    width: 200px;
+}
+
+.gpt-3{
+    width: 200px;
+}
+
+.gpt-2-gemini{
+    width: 200px;
+}
